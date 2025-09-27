@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call Stack</title>
+</head>
+<body>
+    <h1>let's find.....</h1>
+    <p>let's see the average between 0 and 100</p>
+    <p id="demo"></p>
+    <script>
+        function add (a, b){
+             return a+b;
+        }
+        function average(a,b){
+            return add(a,b)/2;
+        }
+        let result=average(0,100);
+        document.getElementById("demo").innerHTML=result;
+    </script>
+    <style>
+        *{
+            text-align: center;
+            color: rgb(20, 148, 105);
+        }
+    </style>
+</body>
+</html>
